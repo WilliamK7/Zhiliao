@@ -63,6 +63,10 @@ public class NextAnswer implements IHook {
 
     @Override
     public void hook() throws Throwable {
+        // 暂时禁用此功能
+        return;
+
+        /*
         if (Helper.prefs.getBoolean("switch_mainswitch", false) && Helper.prefs.getBoolean("switch_nextanswer", false)) {
             XposedHelpers.findAndHookMethod(Helper.AnswerPagerFragment, "setupNextAnswerBtn", XC_MethodReplacement.returnConstant(null));
             if (initView != null) {
@@ -100,5 +104,6 @@ public class NextAnswer implements IHook {
                 });
             }
         }
+        */
     }
 }
